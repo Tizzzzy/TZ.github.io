@@ -26,6 +26,26 @@ export const Showcase: React.SFC<ShowcaseProps> = (ShowcaseProps) => {
   // The 'url' should be relative to the 'public' directory
   const staticImages: StaticImage[] = [
     {
+      url: "/images/margaret.jpg",
+      label: "Margaret",
+      description: "",
+    },
+    {
+      url: "/images/狼.jpg",
+      label: "Wolf",
+      description: "",
+    },
+    {
+      url: "/images/david.jpg",
+      label: "David",
+      description: "",
+    },
+    {
+      url: "/images/好累.jpg",
+      label: "So Tired",
+      description: "",
+    },
+    {
       url: "/images/永恒的瞬间.jpg", // Assuming image1.jpg is in public/images
       label: "Eternal Moments",
       description: "12'' x 16'' acrylic",
